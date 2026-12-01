@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Reel\Api;
+namespace ErnestDefoe\Reel\Api;
 
-use Ernestdefoe\Reel\Provider\Provider;
-use Ernestdefoe\Reel\Providers;
+use ErnestDefoe\Reel\Provider\Provider;
+use ErnestDefoe\Reel\Providers;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;
 use Illuminate\Contracts\Cache\Repository;

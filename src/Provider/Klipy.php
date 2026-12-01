@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Reel\Provider;
+namespace ErnestDefoe\Reel\Provider;
 
 use GuzzleHttp\Client;
 

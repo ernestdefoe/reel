@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Reel;
+namespace ErnestDefoe\Reel;
 
-use Ernestdefoe\Reel\Provider\Giphy;
-use Ernestdefoe\Reel\Provider\Klipy;
-use Ernestdefoe\Reel\Provider\Provider;
+use ErnestDefoe\Reel\Provider\Giphy;
+use ErnestDefoe\Reel\Provider\Klipy;
+use ErnestDefoe\Reel\Provider\Provider;
 use Flarum\Settings\SettingsRepositoryInterface;
 use GuzzleHttp\Client;
 

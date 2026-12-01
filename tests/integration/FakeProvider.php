@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Reel\Tests\integration;
+namespace ErnestDefoe\Reel\Tests\integration;
 
-use Ernestdefoe\Reel\Provider\Provider;
+use ErnestDefoe\Reel\Provider\Provider;
 use RuntimeException;
 
 /** Stands in for GIPHY/KLIPY: records each search and answers from memory. */

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Reel\Provider;
+namespace ErnestDefoe\Reel\Provider;
 
 /**
  * A GIF service. Both return the same shape, so the picker never knows which

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Reel\Tests\integration;
+namespace ErnestDefoe\Reel\Tests\integration;
 
-use Ernestdefoe\Reel\Provider\Provider;
-use Ernestdefoe\Reel\Providers;
+use ErnestDefoe\Reel\Provider\Provider;
+use ErnestDefoe\Reel\Providers;
 use Flarum\Settings\SettingsRepositoryInterface;
 
 /**

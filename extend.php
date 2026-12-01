@@ -4,9 +4,9 @@
  * Reel — GIF search in the composer.
  */
 
-use Ernestdefoe\Reel\Api\SearchController;
-use Ernestdefoe\Reel\Providers;
-use Ernestdefoe\Reel\Throttle;
+use ErnestDefoe\Reel\Api\SearchController;
+use ErnestDefoe\Reel\Providers;
+use ErnestDefoe\Reel\Throttle;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema;

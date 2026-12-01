@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Reel;
+namespace ErnestDefoe\Reel;
 
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Cache\Repository;

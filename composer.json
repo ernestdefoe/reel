@@ -16,10 +16,11 @@
         "flarum/core": "^2.0"
     },
     "autoload": {
-        "psr-4": { "Ernestdefoe\\Reel\\": "src/" }
+        "psr-4": { "ErnestDefoe\\Reel\\": "src/" },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
-        "psr-4": { "Ernestdefoe\\Reel\\Tests\\": "tests/" }
+        "psr-4": { "ErnestDefoe\\Reel\\Tests\\": "tests/" }
     },
     "extra": {
         "flarum-extension": {

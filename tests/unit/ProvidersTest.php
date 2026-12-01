@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Reel\Tests\unit;
+namespace ErnestDefoe\Reel\Tests\unit;
 
-use Ernestdefoe\Reel\Provider\Giphy;
-use Ernestdefoe\Reel\Provider\Klipy;
+use ErnestDefoe\Reel\Provider\Giphy;
+use ErnestDefoe\Reel\Provider\Klipy;
 use GuzzleHttp\Client;
 use GuzzleHttp\Handler\MockHandler;
 use GuzzleHttp\HandlerStack;

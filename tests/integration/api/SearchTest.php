@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Reel\Tests\integration\api;
+namespace ErnestDefoe\Reel\Tests\integration\api;
 
-use Ernestdefoe\Reel\Providers;
-use Ernestdefoe\Reel\Tests\integration\FakeProvider;
-use Ernestdefoe\Reel\Tests\integration\FakeProviders;
+use ErnestDefoe\Reel\Providers;
+use ErnestDefoe\Reel\Tests\integration\FakeProvider;
+use ErnestDefoe\Reel\Tests\integration\FakeProviders;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
